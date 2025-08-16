@@ -59,7 +59,7 @@ cd currency-converter
 
 ## 📸 Preview
 
-![alt text](image.png)
+![alt text](/assets/image.png)
 
 ---
 
