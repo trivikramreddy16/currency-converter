@@ -23,15 +23,17 @@ It fetches real-time exchange rates from a public currency rates API and allows 
 ---
 
 ## 📂 Project Structure
-
+```
 currency-converter/
-│
+│ 
+├── assets/
+|      ├── image.png
+|      ├── us flag.avif
 ├── index.html # Main HTML page
 ├── style.css # Styling for the UI
 ├── script.js # Handles API requests and conversion logic
 └── README.md # Project documentation
-
-
+```
 ---
 
 ## ⚙️ How It Works
